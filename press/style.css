@@ -466,3 +466,51 @@ p {
   }
 }
 
+/* About page — typography refinement */
+
+/* 控制正文閱讀寬度 */
+.about-copy {
+  max-width: 850px;
+  line-height: 1.5;
+}
+
+/* 中英文標題大小 */
+.about-copy h2 {
+  font-size: clamp(32px, 4vw, 52px);
+  margin: 8px 0 14px;
+}
+
+.about-copy h2:lang(zh),
+.about-copy h2:lang(zh-Hant) {
+  font-size: clamp(28px, 3.4vw, 44px);
+}
+
+/* 正文段落間距 */
+.about-copy p {
+  margin: 8px 0 12px;
+}
+
+/* 中英文之間的分割線 */
+.about-copy .divider {
+  margin: 18px 0;
+}
+
+/* 主編介紹 */
+.editorial-team {
+  margin: 0;
+}
+
+.editorial-team h3 {
+  margin: 12px 0 8px;
+}
+
+.editorial-team p {
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+/* 縮短 About 頁面底部留白 */
+.page:has(.about-copy) {
+  padding-bottom: 20px;
+}
+
