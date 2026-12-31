@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,43 +7,618 @@
 <meta name="theme-color" content="#0b0b0b">
 <title>Submit | Double Take Press</title>
 <link rel="stylesheet" href="style.css">
+
 <style>
-.calls-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:start;margin:22px 0}
-.call-card{display:block;width:100%;text-align:left;background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}
-.call-card img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;background:#12110f;border:1px solid var(--line)}
-.call-card:hover img,.call-card[aria-expanded=true] img{border-color:var(--gold)}
-.call-card h3{font-size:21px;line-height:1.2;margin:8px 0 4px;font-weight:500}
-.call-card p{margin:3px 0}.call-card .eyebrow{display:block;margin-top:10px}.call-card .note{display:block;margin-top:8px;text-decoration:underline;text-underline-offset:3px}
-.call-panel{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin:18px 0 30px;scroll-margin-top:16px}
-.call-panel[hidden]{display:none}.call-panel h3{font-size:30px;margin:0 0 12px}.call-panel p{max-width:850px}.call-panel .close-panel{float:right;background:none;border:0;color:inherit;font:inherit;cursor:pointer}.submit-area{margin-top:32px;border-top:1px solid var(--line);padding-top:20px}.submit-area .link-button{margin:12px 0}.call-panel ul{padding-left:24px}
-@media(max-width:700px){.calls-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.call-card h3{font-size:18px}}
+.calls-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    align-items: start;
+    margin: 22px 0;
+}
+
+.call-card {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: 0;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.call-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: contain;
+    background: #12110f;
+    border: 1px solid var(--line);
+}
+
+.call-card:hover img,
+.call-card[aria-expanded="true"] img {
+    border-color: var(--gold);
+}
+
+.call-card h3 {
+    font-size: 21px;
+    line-height: 1.2;
+    margin: 8px 0 4px;
+    font-weight: 500;
+}
+
+.call-card p {
+    margin: 3px 0;
+}
+
+.call-card .eyebrow {
+    display: block;
+    margin-top: 10px;
+}
+
+.call-card .note {
+    display: block;
+    margin-top: 8px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Guidelines panel */
+
+.call-panel {
+    border-top: 1px solid var(--line);
+    border-bottom: none;
+    padding: 22px 0;
+    margin: 18px 0 30px;
+    scroll-margin-top: 16px;
+}
+
+.call-panel[hidden] {
+    display: none;
+}
+
+.call-panel h3 {
+    font-size: 30px;
+    margin: 0 0 12px;
+}
+
+.call-panel p {
+    max-width: 850px;
+}
+
+.call-panel .close-panel {
+    float: right;
+    background: none;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.call-panel ul {
+    padding-left: 24px;
+}
+
+/* Submission area */
+
+.submit-area {
+    margin-top: 32px;
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+}
+
+.submit-area .link-button {
+    margin: 12px 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+    .calls-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px 12px;
+    }
+
+    .call-card h3 {
+        font-size: 18px;
+    }
+}
 </style>
 </head>
-<body><div class="wrap">
-<header><div class="top"><a href="../">← DOUBLE TAKE WORLD</a><a href="mailto:doubletakeworld@outlook.com">CONTACT</a></div>
-<div class="masthead"><div class="rule-short"></div><h1>DOUBLE TAKE PRESS</h1><p class="chinese-name" lang="zh-Hant">且慢文字社</p><p class="motto">Nonsense, justified.</p></div>
-<nav class="nav" aria-label="Press navigation"><a href="index.html">HOME</a><a href="works.html">SELECTED WORKS</a><a href="submit.html" aria-current="page">SUBMIT</a><a href="about.html">ABOUT</a></nav></header>
-<main class="page"><h2>Open Calls <span lang="zh-Hant">徵稿公告</span></h2>
-<div class="calls-grid">
-<button type="button" class="call-card" aria-expanded="false" aria-controls="visual"><img src="Poster_04.webp" alt="Seeing Is Misbelieving visual poetry poster"><span class="eyebrow">2027 SPECIAL CALL · OPEN</span><h3>Seeing Is Misbelieving</h3><p lang="zh-Hant">眼見為虛</p><span class="note">Guidelines <span lang="zh-Hant">徵稿須知</span> +</span></button>
-<button type="button" class="call-card" aria-expanded="false" aria-controls="translation"><img src="Poster_03.webp" alt="International Translation Prize poster"><span class="eyebrow">2027 TRANSLATION PRIZE · OPEN</span><h3>International Translation Prize</h3><p lang="zh-Hant">國際翻譯大賽</p><span class="note">Guidelines <span lang="zh-Hant">徵稿須知</span> +</span></button>
-<button type="button" class="call-card" aria-expanded="false" aria-controls="general"><img src="Poster_02.webp" alt="Year-round call for submissions poster"><span class="eyebrow">YEAR-ROUND · OPEN</span><h3>General Submissions</h3><p lang="zh-Hant">常年徵稿</p><span class="note">Guidelines <span lang="zh-Hant">徵稿須知</span> +</span></button>
-<button type="button" class="call-card" aria-expanded="false" aria-controls="winter"><img src="Poster_01.webp" alt="Winter 2026 inaugural issue poster"><span class="eyebrow">2026 WINTER · CLOSED</span><h3>Inaugural Issue</h3><p lang="zh-Hant">創刊號（已截止）</p><span class="note">Guidelines <span lang="zh-Hant">徵稿須知</span> +</span></button>
-</div>
-<section class="call-panel" id="visual" hidden><button class="close-panel" type="button" aria-label="Close guidelines">×</button><h3>Seeing Is Misbelieving</h3><p lang="zh-Hant">眼見為虛（圖像詩特別徵稿）</p><p>We invite visual poetry, concrete poetry, palindromes, typographic experiments, absurd calligraphy, visual puns and original poetic memes. Explore the absurd relationship between text and image. There is no prescribed form or direction of reading. Works involving images or special layouts may be submitted as PDF drafts.</p><p lang="zh-Hant">本期關注文字與圖像之間的荒誕關係。歡迎圖像詩、回文詩、文字與字形實驗、荒誕書法、視覺雙關，以及各種有詩意的原創梗圖。請圍繞「眼見為虛」進行創作，不拘於形式，不拘於讀法。涉及圖像或特殊排版可提交 PDF 初稿。</p></section>
-<section class="call-panel" id="translation" hidden><button class="close-panel" type="button" aria-label="Close guidelines">×</button><h3>International Translation Prize</h3><p lang="zh-Hant">國際翻譯大賽</p><p>No fidelity. No clarity. No elegance. Full competition rules and submission details to be announced.</p><p lang="zh-Hant">不信、不達、不雅。翻譯，可以更有趣。完整參賽規則及投稿細節待公布。</p></section>
-<section class="call-panel" id="general" hidden><button class="close-panel" type="button" aria-label="Close guidelines">×</button><h3>General Submissions</h3><p lang="zh-Hant">常年徵稿</p><p>We welcome poetry, experimental writing, conceptual literature, satire, absurdism, and works that challenge conventional forms. English and Chinese submissions are welcome. No prescribed themes. No prescribed answers.</p><p lang="zh-Hant">歡迎詩歌、實驗寫作、觀念文學、諷刺、荒誕及挑戰傳統形式的作品。接受中文及英文投稿。不設既定主題，不設標準答案。</p></section>
-<section class="call-panel" id="winter" hidden><button class="close-panel" type="button" aria-label="Close guidelines">×</button><h3>Humour is a serious matter.</h3><p lang="zh-Hant">幽默也是一件嚴肅的事。</p><p>Winter 2026 Inaugural issue. This call is closed. We sought poetry exploring satire, absurdity and dark humour, in English or Chinese, with up to five poems per poet.</p><p lang="zh-Hant">2026冬季創刊號徵稿已截止。本期徵求諷刺、荒誕及黑色幽默詩歌，接受中英文作品，每人最多五首。</p></section>
-<section class="submit-area"><h2>Submit your work</h2><p lang="zh-Hant">提交作品</p><p>Please read the relevant guidelines before submitting.</p><p lang="zh-Hant">投稿前請閱讀相關徵稿須知。</p><a class="link-button" href="https://tally.so/r/9NZV9X" target="_blank" rel="noopener noreferrer">OPEN SUBMISSION FORM ↗ / 開始投稿</a><p class="note">Questions? <a href="mailto:doubletakeworld@outlook.com">doubletakeworld@outlook.com</a></p></section>
+
+<body>
+
+<div class="wrap">
+
+<header>
+
+    <div class="top">
+        <a href="../">← DOUBLE TAKE WORLD</a>
+        <a href="mailto:doubletakeworld@outlook.com">CONTACT</a>
+    </div>
+
+    <div class="masthead">
+        <div class="rule-short"></div>
+        <h1>DOUBLE TAKE PRESS</h1>
+        <p class="chinese-name" lang="zh-Hant">且慢文字社</p>
+        <p class="motto">Nonsense, justified.</p>
+    </div>
+
+    <nav class="nav" aria-label="Press navigation">
+        <a href="index.html">HOME</a>
+        <a href="works.html">SELECTED WORKS</a>
+        <a href="submit.html" aria-current="page">SUBMIT</a>
+        <a href="about.html">ABOUT</a>
+    </nav>
+
+</header>
+
+<main class="page">
+
+    <h2>
+        Open Calls <span lang="zh-Hant">徵稿公告</span>
+    </h2>
+
+    <!-- FOUR OPEN CALL POSTERS -->
+
+    <div class="calls-grid">
+
+        <!-- Visual Poetry -->
+
+        <button type="button"
+                class="call-card"
+                aria-expanded="false"
+                aria-controls="visual">
+
+            <img src="Poster_04.webp"
+                 alt="Seeing Is Misbelieving visual poetry poster">
+
+            <span class="eyebrow">
+                2027 SPECIAL CALL · OPEN
+            </span>
+
+            <span role="heading" aria-level="3" class="call-title">
+                Seeing Is Misbelieving
+            </span>
+
+            <span class="call-chinese" lang="zh-Hant">
+                眼見為虛
+            </span>
+
+            <span class="note">
+                Guidelines <span lang="zh-Hant">徵稿須知</span>
+                <span class="toggle-symbol">+</span>
+            </span>
+
+        </button>
+
+        <!-- Translation Prize -->
+
+        <button type="button"
+                class="call-card"
+                aria-expanded="false"
+                aria-controls="translation">
+
+            <img src="Poster_03.webp"
+                 alt="International Translation Prize poster">
+
+            <span class="eyebrow">
+                2027 TRANSLATION PRIZE · OPEN
+            </span>
+
+            <span role="heading" aria-level="3" class="call-title">
+                International Translation Prize
+            </span>
+
+            <span class="call-chinese" lang="zh-Hant">
+                國際翻譯大賽
+            </span>
+
+            <span class="note">
+                Guidelines <span lang="zh-Hant">徵稿須知</span>
+                <span class="toggle-symbol">+</span>
+            </span>
+
+        </button>
+
+        <!-- General Submissions -->
+
+        <button type="button"
+                class="call-card"
+                aria-expanded="false"
+                aria-controls="general">
+
+            <img src="Poster_02.webp"
+                 alt="Year-round call for submissions poster">
+
+            <span class="eyebrow">
+                YEAR-ROUND · OPEN
+            </span>
+
+            <span role="heading" aria-level="3" class="call-title">
+                General Submissions
+            </span>
+
+            <span class="call-chinese" lang="zh-Hant">
+                常年徵稿
+            </span>
+
+            <span class="note">
+                Guidelines <span lang="zh-Hant">徵稿須知</span>
+                <span class="toggle-symbol">+</span>
+            </span>
+
+        </button>
+
+        <!-- Inaugural Issue -->
+
+        <button type="button"
+                class="call-card"
+                aria-expanded="false"
+                aria-controls="winter">
+
+            <img src="Poster_01.webp"
+                 alt="Winter 2026 inaugural issue poster">
+
+            <span class="eyebrow">
+                2026 WINTER · CLOSED
+            </span>
+
+            <span role="heading" aria-level="3" class="call-title">
+                Inaugural Issue
+            </span>
+
+            <span class="call-chinese" lang="zh-Hant">
+                創刊號（已截止）
+            </span>
+
+            <span class="note">
+                Guidelines <span lang="zh-Hant">徵稿須知</span>
+                <span class="toggle-symbol">+</span>
+            </span>
+
+        </button>
+
+    </div>
+
+    <!-- GUIDELINES: VISUAL POETRY -->
+
+    <section class="call-panel" id="visual" hidden>
+
+        <button class="close-panel"
+                type="button"
+                aria-label="Close guidelines">×</button>
+
+        <h3>Seeing Is Misbelieving</h3>
+
+        <p lang="zh-Hant">
+            眼見為虛（圖像詩特別徵稿）
+        </p>
+
+        <p>
+            We invite visual poetry, concrete poetry, palindromes,
+            typographic experiments, absurd calligraphy, visual puns
+            and original poetic memes. Explore the absurd relationship
+            between text and image. There is no prescribed form or
+            direction of reading. Works involving images or special
+            layouts may be submitted as PDF drafts.
+        </p>
+
+        <p lang="zh-Hant">
+            本期關注文字與圖像之間的荒誕關係。
+            歡迎圖像詩、回文詩、文字與字形實驗、荒誕書法、
+            視覺雙關，以及各種有詩意的原創梗圖。
+            請圍繞「眼見為虛」進行創作，不拘於形式，不拘於讀法。
+            涉及圖像或特殊排版可提交 PDF 初稿。
+        </p>
+
+    </section>
+
+    <!-- GUIDELINES: TRANSLATION PRIZE -->
+
+    <section class="call-panel" id="translation" hidden>
+
+        <button class="close-panel"
+                type="button"
+                aria-label="Close guidelines">×</button>
+
+        <h3>International Translation Prize</h3>
+
+        <p lang="zh-Hant">國際翻譯大賽</p>
+
+        <p>
+            No fidelity. No clarity. No elegance.
+            Full competition rules and submission details
+            to be announced.
+        </p>
+
+        <p lang="zh-Hant">
+            不信、不達、不雅。翻譯，可以更有趣。
+            完整參賽規則及投稿細節待公布。
+        </p>
+
+    </section>
+
+    <!-- GUIDELINES: GENERAL SUBMISSIONS -->
+
+    <section class="call-panel" id="general" hidden>
+
+        <button class="close-panel"
+                type="button"
+                aria-label="Close guidelines">×</button>
+
+        <h3>General Submissions</h3>
+
+        <p lang="zh-Hant">常年徵稿</p>
+
+        <p>
+            We welcome poetry, experimental writing,
+            conceptual literature, satire, absurdism,
+            and works that challenge conventional forms.
+            English and Chinese submissions are welcome.
+            No prescribed themes. No prescribed answers.
+        </p>
+
+        <p lang="zh-Hant">
+            歡迎詩歌、實驗寫作、觀念文學、諷刺、荒誕
+            及挑戰傳統形式的作品。
+            接受中文及英文投稿。
+            不設既定主題，不設標準答案。
+        </p>
+
+    </section>
+
+    <!-- GUIDELINES: INAUGURAL ISSUE -->
+
+    <section class="call-panel" id="winter" hidden>
+
+        <button class="close-panel"
+                type="button"
+                aria-label="Close guidelines">×</button>
+
+        <h3>Humour is a serious matter.</h3>
+
+        <p lang="zh-Hant">
+            幽默也是一件嚴肅的事。
+        </p>
+
+        <p>
+            Winter 2026 Inaugural issue.
+            This call is closed.
+            We sought poetry exploring satire, absurdity
+            and dark humour, in English or Chinese,
+            with up to five poems per poet.
+        </p>
+
+        <p lang="zh-Hant">
+            2026冬季創刊號徵稿已截止。
+            本期徵求諷刺、荒誕及黑色幽默詩歌，
+            接受中英文作品，每人最多五首。
+        </p>
+
+    </section>
+
+    <!-- SUBMISSION FORM -->
+
+    <section class="submit-area">
+
+        <h2>
+            Submit your work
+            <span lang="zh-Hant">提交作品</span>
+        </h2>
+
+        <p>
+            Please read the relevant guidelines before submitting.
+        </p>
+
+        <p lang="zh-Hant">
+            投稿前請閱讀相關徵稿須知。
+        </p>
+
+        <a class="link-button"
+           href="https://tally.so/r/9NZV9X"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            OPEN SUBMISSION FORM ↗ /
+            <span lang="zh-Hant">開始投稿</span>
+
+        </a>
+
+        <p class="note">
+            Questions?
+            <a href="mailto:doubletakeworld@outlook.com">
+                doubletakeworld@outlook.com
+            </a>
+        </p>
+
+    </section>
+
 </main>
-<footer class="footer"><div class="eyebrow">CONNECT / 聯繫我們</div><div class="footer-links"><a href="https://www.instagram.com/doubletakepress/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a><a href="https://www.facebook.com/profile.php?id=61596644762738" target="_blank" rel="noopener noreferrer">FACEBOOK</a><button class="wechat-trigger" type="button" data-qr-open="wechat">WECHAT</button><button class="wechat-trigger" type="button" data-qr-open="xiaohongshu">小紅書</button><a href="mailto:doubletakeworld@outlook.com">EMAIL</a></div><div class="small">DOUBLE TAKE PRESS · 且慢文字社</div></footer></div>
-<dialog id="social-qr-dialog" class="wechat-dialog" aria-labelledby="social-qr-title"><div class="wechat-dialog-inner"><button class="wechat-close" type="button" aria-label="Close QR code" data-qr-close>×</button><div class="eyebrow" id="social-qr-title">WECHAT OFFICIAL ACCOUNT</div><img id="social-qr-image" src="wechat-official.jpeg" alt="WeChat official account QR code" width="320" height="320"><p id="social-qr-caption">微信公眾號 · 掃碼關注</p></div></dialog>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="eyebrow">
+        CONNECT / 聯繫我們
+    </div>
+
+    <div class="footer-links">
+
+        <a href="https://www.instagram.com/doubletakepress/"
+           target="_blank"
+           rel="noopener noreferrer">
+            INSTAGRAM
+        </a>
+
+        <a href="https://www.facebook.com/profile.php?id=61596644762738"
+           target="_blank"
+           rel="noopener noreferrer">
+            FACEBOOK
+        </a>
+
+        <button class="wechat-trigger"
+                type="button"
+                data-qr-open="wechat">
+            WECHAT
+        </button>
+
+        <button class="wechat-trigger"
+                type="button"
+                data-qr-open="xiaohongshu">
+            小紅書
+        </button>
+
+        <a href="mailto:doubletakeworld@outlook.com">
+            EMAIL
+        </a>
+
+    </div>
+
+    <div class="small">
+        DOUBLE TAKE PRESS · 且慢文字社
+    </div>
+
+</footer>
+
+</div>
+
+<!-- SOCIAL MEDIA QR CODE -->
+
+<dialog id="social-qr-dialog"
+        class="wechat-dialog"
+        aria-labelledby="social-qr-title">
+
+    <div class="wechat-dialog-inner">
+
+        <button class="wechat-close"
+                type="button"
+                aria-label="Close QR code"
+                data-qr-close>×</button>
+
+        <div class="eyebrow" id="social-qr-title">
+            WECHAT OFFICIAL ACCOUNT
+        </div>
+
+        <img id="social-qr-image"
+             src="wechat-official.jpeg"
+             alt="WeChat official account QR code"
+             width="320"
+             height="320">
+
+        <p id="social-qr-caption">
+            微信公眾號 · 掃碼關注
+        </p>
+
+    </div>
+
+</dialog>
+
+<style>
+/* Valid inline elements inside poster buttons */
+
+.call-card .call-title {
+    display: block;
+    font-family: inherit;
+    font-size: 21px;
+    line-height: 1.2;
+    margin: 8px 0 4px;
+    font-weight: 500;
+}
+
+.call-card .call-chinese {
+    display: block;
+    margin: 3px 0;
+}
+
+@media (max-width: 700px) {
+    .call-card .call-title {
+        font-size: 18px;
+    }
+}
+</style>
+
 <script src="wechat.js" defer></script>
+
+<!-- OPEN / CLOSE GUIDELINES -->
+
 <script>
+
 const cards = [...document.querySelectorAll('.call-card')];
-function setOpen(active){cards.forEach(card=>{const open=card===active;card.setAttribute('aria-expanded',String(open));document.getElementById(card.getAttribute('aria-controls')).hidden=!open;card.querySelector('.note').innerHTML = open
-    ? 'Guidelines <span lang="zh-Hant">徵稿須知</span> −'
-    : 'Guidelines <span lang="zh-Hant">徵稿須知</span> +';}
-cards.forEach(card=>card.addEventListener('click',()=>{const open=card.getAttribute('aria-expanded')==='true';setOpen(open?null:card);if(!open)document.getElementById(card.getAttribute('aria-controls')).scrollIntoView({behavior:'smooth',block:'nearest'});}));
-document.querySelectorAll('.close-panel').forEach(btn=>btn.addEventListener('click',()=>{const active=cards.find(c=>c.getAttribute('aria-expanded')==='true');setOpen(null);active?.focus();}));
-</script></body></html>
+
+function setOpen(active) {
+
+    cards.forEach(card => {
+
+        const open = card === active;
+
+        const panel = document.getElementById(
+            card.getAttribute('aria-controls')
+        );
+
+        card.setAttribute(
+            'aria-expanded',
+            String(open)
+        );
+
+        panel.hidden = !open;
+
+        card.querySelector('.toggle-symbol').textContent =
+            open ? '−' : '+';
+
+    });
+
+}
+
+cards.forEach(card => {
+
+    card.addEventListener('click', () => {
+
+        const wasOpen =
+            card.getAttribute('aria-expanded') === 'true';
+
+        setOpen(wasOpen ? null : card);
+
+        if (!wasOpen) {
+
+            const panel = document.getElementById(
+                card.getAttribute('aria-controls')
+            );
+
+            panel.scrollIntoView({
+                behavior: 'smooth',
+                block: 'nearest'
+            });
+
+        }
+
+    });
+
+});
+
+document.querySelectorAll('.close-panel').forEach(btn => {
+
+    btn.addEventListener('click', () => {
+
+        const active = cards.find(
+            card => card.getAttribute('aria-expanded') === 'true'
+        );
+
+        setOpen(null);
+
+        if (active) {
+            active.focus();
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
