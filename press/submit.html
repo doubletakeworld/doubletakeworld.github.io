@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -126,6 +125,39 @@
         font-size: 18px;
     }
 }
+
+/* Submission methods and numbered notes */
+.submit-area h3 {
+    font-size: 24px;
+    font-weight: 500;
+    margin: 28px 0 12px;
+}
+.submit-area .email-subject {
+    overflow-wrap: anywhere;
+    padding-left: 12px;
+    border-left: 1px solid var(--gold);
+}
+.submit-area .submission-notes {
+    list-style: decimal outside;
+    padding-left: 1.6em;
+    margin: 16px 0 24px;
+}
+.submission-notes > li {
+    display: list-item;
+    list-style-type: decimal;
+    padding-left: 6px;
+    margin-bottom: 18px;
+}
+.submission-notes > li::marker {
+    color: var(--gold);
+}
+.submission-notes li p {
+    margin: 4px 0;
+}
+.submission-notes li:last-child {
+    margin-bottom: 0;
+}
+
 </style>
 </head>
 
@@ -404,37 +436,61 @@
     <!-- SUBMISSION FORM -->
 
     <section class="submit-area">
+        <h2>Submit your work <span lang="zh-Hant">提交作品</span></h2>
+        <p>Please read the relevant guidelines before submitting.</p>
+        <p lang="zh-Hant">投稿前請閱讀相關徵稿須知。</p>
 
-        <h2>
-            Submit your work
-            <span lang="zh-Hant">提交作品</span>
-        </h2>
+        <h3>Online Submission <span lang="zh-Hant">網上投稿</span></h3>
+        <a class="link-button" href="https://tally.so/r/9NZV9X" target="_blank" rel="noopener noreferrer">OPEN SUBMISSION FORM / <span lang="zh-Hant">開始投稿</span></a>
 
-        <p>
-            Please read the relevant guidelines before submitting.
-        </p>
+        <h3>Email Submission <span lang="zh-Hant">郵件投稿</span></h3>
+        <p>Alternatively, you may send your work directly to <a href="mailto:doubletakeworld@outlook.com">doubletakeworld@outlook.com</a>.</p>
+        <p lang="zh-Hant">您亦可直接將作品發送至我們的電子郵箱。</p>
+        <p>Please use the following email subject format:</p>
+        <p lang="zh-Hant">請使用以下郵件標題格式：</p>
+        <div class="email-subject">
+            <p>Submission + Project + Work Title + Author Name</p>
+            <p lang="zh-Hant">投稿 + 徵稿項目 + 作品名稱 + 作者姓名（或筆名）</p>
+        </div>
+        <p>Please attach your work and include any information required by the relevant open call. Pen names are welcome.</p>
+        <p lang="zh-Hant">請附上您的作品及相關徵稿項目所要求的資料。歡迎使用筆名。</p>
 
-        <p lang="zh-Hant">
-            投稿前請閱讀相關徵稿須知。
-        </p>
-
-        <a class="link-button"
-           href="https://tally.so/r/9NZV9X"
-           target="_blank"
-           rel="noopener noreferrer">
-
-            OPEN SUBMISSION FORM ↗ /
-            <span lang="zh-Hant">開始投稿</span>
-
-        </a>
-
-        <p class="note">
-            Questions?
-            <a href="mailto:doubletakeworld@outlook.com">
-                doubletakeworld@outlook.com
-            </a>
-        </p>
-
+        <h3>Submission Notes <span lang="zh-Hant">投稿須知</span></h3>
+        <ol class="submission-notes">
+            <li>
+                <p>No sexism. No racism. We welcome satire, not discrimination.</p>
+                <p lang="zh-Hant">拒絕性別歧視及種族歧視。我們歡迎諷刺，但不歡迎歧視。</p>
+            </li>
+            <li>
+                <p>Authors retain copyright to their work. Publication and promotional permissions will be agreed upon with the authors.</p>
+                <p lang="zh-Hant">作者保留其作品的著作權。出版及宣傳所涉及的使用授權將與作者另行確認。</p>
+            </li>
+            <li>
+                <p>Simultaneous submissions are welcome. However, we only publish previously unpublished works and require first publication rights. Please notify us promptly if your work is accepted elsewhere.</p>
+                <p lang="zh-Hant">接受一稿多投，但我們僅發表未曾公開發表的作品，並要求首次發表權。若作品已被其他刊物錄用，請及時通知我們。</p>
+            </li>
+            <li>
+                <p>The use of AI in creative work is permitted. We reserve the right to reject any submission, regardless of whether AI was used. All submissions are subject to the same editorial standards.</p>
+                <p lang="zh-Hant">允許使用人工智能進行創作。無論作品是否涉及人工智能，我們均保留拒稿的權利。所有作品適用相同的編輯標準。</p>
+            </li>
+            <li>
+                <p>We respond to all submissions within one month of receipt.</p>
+                <p lang="zh-Hant">我們將在收到投稿後的一個月內回覆所有投稿者。</p>
+            </li>
+            <li>
+                <p>By submitting, you confirm that you hold the necessary rights to your work. Plagiarism and unauthorised use of copyrighted material are not accepted.</p>
+                <p lang="zh-Hant">投稿即表示您確認擁有作品所涉及的必要權利。不接受抄襲或未經授權使用他人受著作權保護的內容。</p>
+            </li>
+            <li>
+                <p>Double Take Press is a bilingual publication. Selected works may be translated into English or Chinese, subject to the author’s approval before publication.</p>
+                <p lang="zh-Hant">且慢文字社為中英雙語出版平台。入選作品可能被譯為英文或中文，譯文將於發表前交由作者確認。</p>
+            </li>
+            <li>
+                <p>We reserve the right to make independent editorial decisions and are under no obligation to provide individual feedback or reasons for rejection.</p>
+                <p lang="zh-Hant">我們保留獨立編輯及選稿的權利，不承諾提供個別作品的評價或拒稿理由。</p>
+            </li>
+        </ol>
+        <p class="note">Questions? / <span lang="zh-Hant">其他疑問？</span> <a href="mailto:doubletakeworld@outlook.com">doubletakeworld@outlook.com</a></p>
     </section>
 
 </main>
