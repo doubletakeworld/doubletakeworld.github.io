@@ -40,7 +40,9 @@
 <script src="wechat.js" defer></script>
 <script>
 const cards = [...document.querySelectorAll('.call-card')];
-function setOpen(active){cards.forEach(card=>{const open=card===active;card.setAttribute('aria-expanded',String(open));document.getElementById(card.getAttribute('aria-controls')).hidden=!open;card.querySelector('.note').textContent=open?'Guidelines −':'Guidelines +';});}
+function setOpen(active){cards.forEach(card=>{const open=card===active;card.setAttribute('aria-expanded',String(open));document.getElementById(card.getAttribute('aria-controls')).hidden=!open;card.querySelector('.note').innerHTML = open
+    ? 'Guidelines <span lang="zh-Hant">徵稿須知</span> −'
+    : 'Guidelines <span lang="zh-Hant">徵稿須知</span> +';}
 cards.forEach(card=>card.addEventListener('click',()=>{const open=card.getAttribute('aria-expanded')==='true';setOpen(open?null:card);if(!open)document.getElementById(card.getAttribute('aria-controls')).scrollIntoView({behavior:'smooth',block:'nearest'});}));
 document.querySelectorAll('.close-panel').forEach(btn=>btn.addEventListener('click',()=>{const active=cards.find(c=>c.getAttribute('aria-expanded')==='true');setOpen(null);active?.focus();}));
 </script></body></html>
