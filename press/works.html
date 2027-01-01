@@ -1,1 +1,1515 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0b0b"><title>Selected Works | Double Take Press</title><meta name="description" content="Double Take Press — Nonsense, justified. Independent experimental literature and art."><link rel="stylesheet" href="style.css"></head><body><div class="wrap"><header><div class="top"><a href="../">← DOUBLE TAKE WORLD</a><a href="mailto:doubletakeworld@outlook.com">CONTACT</a></div><div class="masthead"><div class="rule-short"></div><h1>DOUBLE TAKE PRESS</h1><p class="chinese-name">且慢文字社</p><p class="motto">Nonsense, justified.</p></div><nav class="nav" aria-label="Press navigation"><a href="index.html">HOME</a><a href="works.html" aria-current="page">SELECTED WORKS</a><a href="/press/submit.html">SUBMIT</a><a href="about.html">ABOUT</a></nav></header><main class="page"><div class="eyebrow">ARCHIVE / SELECTED WORKS</div><h2>Selected Works</h2><p class="intro">A home for poetry, experimental writing, translation, and visual art. Issues are collected here alongside individual works.</p><div class="works-grid section"><article class="work"><div class="eyebrow">ISSUES / FORTHCOMING</div><h3>Meme Special Issue</h3><p>2027 · Planned annual issue. Contents will be announced after editorial selection.</p><span class="note">Not yet published</span></article><article class="work"><div class="eyebrow">POETRY & WRITING</div><h3>Selected texts</h3><p>Individual published works will appear here with author credits and reading pages.</p><span class="note">Coming soon</span></article><article class="work"><div class="eyebrow">VISUAL ART</div><h3>Conceptual experiments</h3><p>Images, interdisciplinary work, and collaborations.</p><span class="note">Coming soon</span></article></div></main><footer class="footer"><div class="eyebrow">CONNECT / 聯繫我們</div><div class="footer-links"><a href="https://www.instagram.com/doubletakepress/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a><a href="https://www.facebook.com/profile.php?id=61596644762738" target="_blank" rel="noopener noreferrer">FACEBOOK</a><button class="wechat-trigger" type="button" data-qr-open="wechat">WECHAT</button><button class="wechat-trigger" type="button" data-qr-open="xiaohongshu">小紅書</button><a href="mailto:doubletakeworld@outlook.com">EMAIL</a></div><div class="small">DOUBLE TAKE PRESS · 且慢文字社</div></footer></div><dialog id="social-qr-dialog" class="wechat-dialog" aria-labelledby="social-qr-title"><div class="wechat-dialog-inner"><button class="wechat-close" type="button" aria-label="Close QR code" data-qr-close>×</button><div class="eyebrow" id="social-qr-title">WECHAT OFFICIAL ACCOUNT</div><img id="social-qr-image" src="wechat-official.jpeg" alt="WeChat official account QR code" width="320" height="320"><p id="social-qr-caption">微信公眾號 · 掃碼關注</p></div></dialog><script src="wechat.js" defer></script></body></html>
+
+<!doctype html>
+<html lang="en">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b0b">
+
+<title>Selected Works | Double Take Press</title>
+
+<meta name="description" content="Explore selected poems, poets, and issues from Double Take Press.">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* ARCHIVE NAVIGATION */
+
+.archive-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    margin: 24px 0;
+}
+
+.archive-tab {
+    display: block;
+    padding: 14px 6px;
+    text-align: center;
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 15px;
+    color: var(--gold);
+    border-bottom: 2px solid transparent;
+}
+
+.archive-tab:hover,
+.archive-tab.active {
+    background: var(--panel);
+    border-bottom-color: var(--gold);
+}
+
+
+/* ARCHIVE CONTENT */
+
+.archive-content {
+    min-height: 240px;
+}
+
+.archive-content h3 {
+    font-size: 30px;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.archive-content p {
+    margin: 8px 0;
+}
+
+.archive-back {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    margin-bottom: 22px;
+    text-decoration: none;
+}
+
+
+/* ISSUES */
+
+.issue-block {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.issue-layout {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.issue-cover {
+    aspect-ratio: 2 / 3;
+    padding: 20px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.issue-cover-title {
+    font-size: 28px;
+    line-height: 1.05;
+    font-style: italic;
+}
+
+.issue-cover img {
+    width: 100%;
+    display: block;
+}
+
+
+/* POEM LIST */
+
+.poem-list {
+    margin-top: 18px;
+}
+
+.poem-entry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+}
+
+.poem-entry:last-child {
+    border-bottom: none;
+}
+
+.poem-entry:hover {
+    color: #d0c2a2;
+}
+
+.poem-entry-title {
+    font-size: 23px;
+    line-height: 1.3;
+}
+
+.poem-meta {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.poem-votes {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+
+/* SEARCH */
+
+.archive-search {
+    width: 100%;
+    padding: 13px 14px;
+    margin: 8px 0 20px;
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--line);
+    border-radius: 0;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+
+/* POET DIRECTORY */
+
+.poet-profile {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.poet-name {
+    display: inline-block;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+.poet-bio {
+    max-width: 850px;
+    line-height: 1.6;
+}
+
+.poet-issue-title {
+    margin-top: 20px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+}
+
+
+/* INDIVIDUAL POEM */
+
+.poem-reading {
+    margin: 15px 0 40px;
+}
+
+.reading-title {
+    font-size: clamp(32px, 5vw, 56px);
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+.reading-author {
+    font-size: 21px;
+    margin: 12px 0 20px;
+}
+
+.bilingual-poem {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+    padding: 30px 0;
+    margin: 24px 0;
+    border-top: 1px solid var(--line);
+}
+
+.poem-column {
+    min-width: 0;
+}
+
+.poem-column + .poem-column {
+    border-left: 1px solid var(--line);
+    padding-left: 30px;
+}
+
+.poem-text {
+    font-family: var(--font-editorial);
+    font-size: 21px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin-top: 22px;
+}
+
+.poem-text:lang(zh-Hant) {
+    font-family: 'LXGW WenKai TC', serif;
+}
+
+
+/* LAO TIAN NAI — INLINE VOTING */
+
+.vote-section {
+    border-top: 1px solid var(--line);
+    padding: 32px 0;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.vote-heading {
+    font-family: 'LXGW WenKai TC', serif;
+    font-size: 38px;
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+.vote-count {
+    font-size: 48px;
+    line-height: 1.1;
+    margin: 16px 0 6px;
+}
+
+.vote-form {
+    max-width: 600px;
+    margin: 25px auto 0;
+    text-align: left;
+}
+
+.vote-input-row {
+    display: flex;
+    gap: 10px;
+}
+
+.vote-email {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid var(--line);
+    color: var(--gold);
+    font: inherit;
+    border-radius: 0;
+}
+
+.vote-button {
+    background: var(--gold);
+    color: var(--bg);
+    border: 1px solid var(--gold);
+    padding: 10px 22px;
+    font-family: 'LXGW WenKai TC', serif;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 0;
+}
+
+.vote-button:hover {
+    background: transparent;
+    color: var(--gold);
+}
+
+.vote-button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.subscribe-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 15px;
+    margin-top: 14px;
+}
+
+.subscribe-label input {
+    accent-color: var(--gold);
+    margin-top: 5px;
+}
+
+.vote-policy {
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.vote-status {
+    min-height: 24px;
+    margin-top: 14px;
+    text-align: center;
+    font-size: 15px;
+}
+
+
+/* PREVIOUS AND NEXT POEM */
+
+.poem-pagination {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+    margin-top: 20px;
+}
+
+.poem-pagination a {
+    text-decoration: none;
+    font-size: 16px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .archive-tab {
+        font-size: 12px;
+    }
+
+    .issue-layout {
+        grid-template-columns: 110px 1fr;
+        gap: 18px;
+    }
+
+    .issue-cover {
+        padding: 10px;
+    }
+
+    .issue-cover-title {
+        font-size: 20px;
+    }
+
+    .poem-entry-title {
+        font-size: 19px;
+    }
+
+    .bilingual-poem {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .poem-column + .poem-column {
+        border-left: none;
+        border-top: 1px solid var(--line);
+        padding-left: 0;
+        padding-top: 24px;
+    }
+
+    .poem-text {
+        font-size: 19px;
+    }
+
+    .vote-button {
+        font-size: 17px;
+        padding: 10px 14px;
+    }
+
+    .vote-email {
+        font-size: 16px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="wrap">
+
+<header>
+
+    <div class="top">
+        <a href="../">← DOUBLE TAKE WORLD</a>
+        <a href="mailto:doubletakeworld@outlook.com">CONTACT</a>
+    </div>
+
+    <div class="masthead">
+        <div class="rule-short"></div>
+        <h1>DOUBLE TAKE PRESS</h1>
+        <p class="chinese-name" lang="zh-Hant">且慢文字社</p>
+        <p class="motto">Nonsense, justified.</p>
+    </div>
+
+    <nav class="nav" aria-label="Press navigation">
+        <a href="index.html">HOME</a>
+        <a href="works.html" aria-current="page">SELECTED WORKS</a>
+        <a href="/press/submit.html">SUBMIT</a>
+        <a href="about.html">ABOUT</a>
+    </nav>
+
+</header>
+
+<main class="page">
+
+    <h2>
+        Selected Works <span lang="zh-Hant">入選作品</span>
+    </h2>
+
+    <nav class="archive-nav" aria-label="Archive navigation">
+
+        <a href="#issues"
+           class="archive-tab active"
+           data-tab="issues">
+            ISSUES <span lang="zh-Hant">刊期</span>
+        </a>
+
+        <a href="#poems"
+           class="archive-tab"
+           data-tab="poems">
+            POEMS <span lang="zh-Hant">詩作</span>
+        </a>
+
+        <a href="#poets"
+           class="archive-tab"
+           data-tab="poets">
+            POETS <span lang="zh-Hant">詩人</span>
+        </a>
+
+    </nav>
+
+    <div id="archive-content" class="archive-content"></div>
+
+    <p class="note">
+        Preview content and simulated voting /
+        <span lang="zh-Hant">示例作品及模擬投票</span>
+    </p>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="eyebrow">
+        CONNECT / 聯繫我們
+    </div>
+
+    <div class="footer-links">
+
+        <a href="https://www.instagram.com/doubletakepress/"
+           target="_blank" rel="noopener noreferrer">
+            INSTAGRAM
+        </a>
+
+        <a href="https://www.facebook.com/profile.php?id=61596644762738"
+           target="_blank" rel="noopener noreferrer">
+            FACEBOOK
+        </a>
+
+        <button class="wechat-trigger"
+                type="button"
+                data-qr-open="wechat">
+            WECHAT
+        </button>
+
+        <button class="wechat-trigger"
+                type="button"
+                data-qr-open="xiaohongshu">
+            小紅書
+        </button>
+
+        <a href="mailto:doubletakeworld@outlook.com">
+            EMAIL
+        </a>
+
+    </div>
+
+    <div class="small">
+        DOUBLE TAKE PRESS · 且慢文字社
+    </div>
+
+</footer>
+
+</div>
+
+
+<!-- SOCIAL MEDIA QR CODE -->
+
+<dialog id="social-qr-dialog"
+        class="wechat-dialog"
+        aria-labelledby="social-qr-title">
+
+    <div class="wechat-dialog-inner">
+
+        <button class="wechat-close"
+                type="button"
+                aria-label="Close QR code"
+                data-qr-close>×</button>
+
+        <div class="eyebrow" id="social-qr-title">
+            WECHAT OFFICIAL ACCOUNT
+        </div>
+
+        <img id="social-qr-image"
+             src="wechat-official.jpeg"
+             alt="WeChat official account QR code"
+             width="320"
+             height="320">
+
+        <p id="social-qr-caption">
+            微信公眾號 · 掃碼關注
+        </p>
+
+    </div>
+
+</dialog>
+
+<script src="wechat.js" defer></script>
+
+<script>
+(() => {
+
+
+// ========================================
+// 1. ISSUES / 刊期
+// ========================================
+
+const issues = [
+
+    {
+        id: "winter-2026",
+        volume: "VOL. 01",
+        date: "WINTER 2026",
+        title: "Inaugural Issue",
+        chinese: "創刊號",
+        subtitle: "Humour is a serious matter.",
+        cover: "",
+        forthcoming: false
+    },
+
+    {
+        id: "seeing-is-misbelieving",
+        volume: "SPECIAL ISSUE",
+        date: "2027",
+        title: "Seeing Is Misbelieving",
+        chinese: "眼見為虛",
+        subtitle: "Visual poetry and textual experiments.",
+        cover: "",
+        forthcoming: true
+    }
+
+];
+
+
+// ========================================
+// 2. POETS / 詩人資料
+// All current author profiles are examples.
+// ========================================
+
+const poets = [
+
+    {
+        id: "sample-poet-a",
+        name: "Sample Poet A",
+        chinese: "示例詩人甲",
+        bio: "A short author biography will appear here.",
+        bioChinese: "此處將放置詩人提供的簡短自述。"
+    },
+
+    {
+        id: "sample-poet-b",
+        name: "Sample Poet B",
+        chinese: "示例詩人乙",
+        bio: "An unconventional introduction to the poet.",
+        bioChinese: "此處將放置有趣的詩人簡介。"
+    }
+
+];
+
+
+// ========================================
+// 3. POEMS / 詩作資料
+// Original demonstration text.
+// ========================================
+
+const poems = [
+
+    {
+        id: "sample-poem-01",
+        title: "The Meeting",
+        chinese: "會議",
+        poet: "sample-poet-a",
+        issue: "winter-2026",
+
+        originalLanguage: "zh-Hant",
+        translationLanguage: "en",
+
+        original: `會議結束後
+
+大家決定
+
+下次開會
+
+討論如何減少會議`,
+
+        translation: `After the meeting
+
+everyone decided
+
+to hold another meeting
+
+to discuss having fewer meetings.`
+
+    },
+
+    {
+        id: "sample-poem-02",
+        title: "Instructions",
+        chinese: "使用說明",
+        poet: "sample-poet-a",
+        issue: "winter-2026",
+
+        originalLanguage: "en",
+        translationLanguage: "zh-Hant",
+
+        original: `Do not open
+
+until you have read
+
+the instructions inside.`,
+
+        translation: `請勿打開
+
+直至您讀完
+
+裡面的使用說明。`
+
+    },
+
+    {
+        id: "sample-poem-03",
+        title: "A New Chair",
+        chinese: "新椅子",
+        poet: "sample-poet-b",
+        issue: "winter-2026",
+
+        originalLanguage: "zh-Hant",
+        translationLanguage: "en",
+
+        original: `新椅子到了
+
+坐椅子的人
+
+沒有換。`,
+
+        translation: `The new chair arrived.
+
+The person sitting on it
+
+remained the same.`
+
+    }
+
+];
+
+
+// ========================================
+// 4. SHARED UTILITIES
+// ========================================
+
+const content = document.getElementById("archive-content");
+
+const tabs = document.querySelectorAll(".archive-tab");
+
+const memoryVotes = {};
+
+function escapeHTML(value) {
+
+    const el = document.createElement("span");
+
+    el.textContent = value ?? "";
+
+    return el.innerHTML
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+
+}
+
+function getPoet(id) {
+    return poets.find(poet => poet.id === id);
+}
+
+function getIssue(id) {
+    return issues.find(issue => issue.id === id);
+}
+
+function getPoem(id) {
+    return poems.find(poem => poem.id === id);
+}
+
+function updateTabs(active) {
+
+    tabs.forEach(tab => {
+
+        const selected = tab.dataset.tab === active;
+
+        tab.classList.toggle("active", selected);
+
+        if (selected) {
+            tab.setAttribute("aria-current", "page");
+        } else {
+            tab.removeAttribute("aria-current");
+        }
+
+    });
+
+}
+
+
+// ========================================
+// 5. DEMO VOTE STORAGE
+// Local browser only. No emails are sent.
+// ========================================
+
+function getVotes(poemId) {
+
+    try {
+
+        const saved = JSON.parse(
+            localStorage.getItem("dtp-votes-" + poemId) || "[]"
+        );
+
+        return Array.isArray(saved) ? saved : [];
+
+    } catch {
+
+        return memoryVotes[poemId] || [];
+
+    }
+
+}
+
+function saveVotes(poemId, votes) {
+
+    memoryVotes[poemId] = votes;
+
+    try {
+
+        localStorage.setItem(
+            "dtp-votes-" + poemId,
+            JSON.stringify(votes)
+        );
+
+    } catch {
+
+        // Fallback: votes last for this page session.
+
+    }
+
+}
+
+function getVoteCount(poemId) {
+    return getVotes(poemId).length;
+}
+
+async function hashEmail(email) {
+
+    const normalized = email.trim().toLowerCase();
+
+    const bytes = new TextEncoder().encode(normalized);
+
+    const hash = await crypto.subtle.digest("SHA-256", bytes);
+
+    return Array.from(new Uint8Array(hash))
+        .map(byte => byte.toString(16).padStart(2, "0"))
+        .join("");
+
+}
+
+
+// ========================================
+// 6. POEM LIST COMPONENT
+// ========================================
+
+function poemEntry(poem) {
+
+    const poet = getPoet(poem.poet);
+
+    const issue = getIssue(poem.issue);
+
+    return `
+        <a class="poem-entry" href="#poem/${poem.id}">
+
+            <div>
+
+                <div class="poem-entry-title">
+                    ${escapeHTML(poem.title)}
+                    <span lang="zh-Hant">
+                        ${escapeHTML(poem.chinese)}
+                    </span>
+                </div>
+
+                <div class="poem-meta">
+                    ${escapeHTML(poet.name)}
+                    · ${escapeHTML(issue.date)}
+                </div>
+
+            </div>
+
+            <span class="poem-votes">
+                老天奶 ${getVoteCount(poem.id)}
+            </span>
+
+        </a>
+    `;
+
+}
+
+
+// ========================================
+// 7. ISSUES PAGE
+// ========================================
+
+function renderIssues() {
+
+    updateTabs("issues");
+
+    content.innerHTML = issues.map(issue => {
+
+        const selectedPoems = poems.filter(
+            poem => poem.issue === issue.id
+        );
+
+        const cover = issue.cover
+
+            ? `<img src="${escapeHTML(issue.cover)}"
+                    alt="${escapeHTML(issue.title)}">`
+
+            : `
+                <div class="issue-cover">
+
+                    <div class="eyebrow">
+                        DOUBLE TAKE PRESS
+                    </div>
+
+                    <div class="issue-cover-title">
+                        ${escapeHTML(issue.subtitle)}
+                    </div>
+
+                    <div class="eyebrow">
+                        ${escapeHTML(issue.volume)}
+                        · ${escapeHTML(issue.date)}
+                    </div>
+
+                </div>
+            `;
+
+        return `
+
+            <section class="issue-block">
+
+                <div class="issue-layout">
+
+                    <div>
+                        ${cover}
+                    </div>
+
+                    <div>
+
+                        <div class="eyebrow">
+                            ${escapeHTML(issue.volume)}
+                            · ${escapeHTML(issue.date)}
+                        </div>
+
+                        <h3>
+                            ${escapeHTML(issue.title)}
+                            <span lang="zh-Hant">
+                                ${escapeHTML(issue.chinese)}
+                            </span>
+                        </h3>
+
+                        <p>
+                            ${escapeHTML(issue.subtitle)}
+                        </p>
+
+                        ${issue.forthcoming
+
+                            ? `
+                                <p class="note">
+                                    Forthcoming /
+                                    <span lang="zh-Hant">
+                                        尚未出版
+                                    </span>
+                                </p>
+                            `
+
+                            : `
+                                <div class="eyebrow">
+                                    SELECTED POEMS / 入選詩作
+                                </div>
+
+                                <div class="poem-list">
+                                    ${selectedPoems.map(poemEntry).join("")}
+                                </div>
+                            `
+                        }
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        `;
+
+    }).join("");
+
+}
+
+
+// ========================================
+// 8. POEMS PAGE
+// ========================================
+
+function renderPoems() {
+
+    updateTabs("poems");
+
+    content.innerHTML = `
+
+        <input type="search"
+               id="poem-search"
+               class="archive-search"
+               aria-label="Search poems or poets"
+               placeholder="Search poems or poets / 搜尋詩作或詩人">
+
+        <div id="poem-results" class="poem-list"></div>
+
+    `;
+
+    const search = document.getElementById("poem-search");
+
+    const results = document.getElementById("poem-results");
+
+    function filterPoems() {
+
+        const query = search.value.trim().toLowerCase();
+
+        const filtered = poems.filter(poem => {
+
+            const poet = getPoet(poem.poet);
+
+            const searchable = [
+
+                poem.title,
+                poem.chinese,
+                poet.name,
+                poet.chinese
+
+            ].join(" ").toLowerCase();
+
+            return searchable.includes(query);
+
+        });
+
+        results.innerHTML = filtered.length
+
+            ? filtered.map(poemEntry).join("")
+
+            : `<p>No results / 未找到相關詩作</p>`;
+
+    }
+
+    search.addEventListener("input", filterPoems);
+
+    filterPoems();
+
+}
+
+
+// ========================================
+// 9. POET PROFILE COMPONENT
+// ========================================
+
+function poetProfile(poet) {
+
+    const selectedPoems = poems.filter(
+        poem => poem.poet === poet.id
+    );
+
+    const poetIssues = issues.filter(issue =>
+        selectedPoems.some(poem => poem.issue === issue.id)
+    );
+
+    const workGroups = poetIssues.map(issue => `
+
+        <div class="poet-issue-title">
+
+            ${escapeHTML(issue.volume)}
+            · ${escapeHTML(issue.date)}
+            · ${escapeHTML(issue.title)}
+
+        </div>
+
+        <div class="poem-list">
+
+            ${selectedPoems
+                .filter(poem => poem.issue === issue.id)
+                .map(poemEntry)
+                .join("")}
+
+        </div>
+
+    `).join("");
+
+    return `
+
+        <article class="poet-profile">
+
+            <a class="poet-name" href="#poet/${poet.id}">
+
+                ${escapeHTML(poet.name)}
+
+                <span lang="zh-Hant">
+                    ${escapeHTML(poet.chinese)}
+                </span>
+
+            </a>
+
+            <div class="poet-bio">
+
+                <p>${escapeHTML(poet.bio)}</p>
+
+                <p lang="zh-Hant">
+                    ${escapeHTML(poet.bioChinese)}
+                </p>
+
+            </div>
+
+            <div class="eyebrow">
+                SELECTED WORKS / 入選作品
+            </div>
+
+            ${workGroups}
+
+        </article>
+
+    `;
+
+}
+
+
+// ========================================
+// 10. POETS PAGE
+// ========================================
+
+function renderPoets() {
+
+    updateTabs("poets");
+
+    content.innerHTML = `
+
+        <input type="search"
+               id="poet-search"
+               class="archive-search"
+               aria-label="Search poets"
+               placeholder="Search poets / 搜尋詩人">
+
+        <div id="poet-results"></div>
+
+    `;
+
+    const search = document.getElementById("poet-search");
+
+    const results = document.getElementById("poet-results");
+
+    function filterPoets() {
+
+        const query = search.value.trim().toLowerCase();
+
+        const filtered = poets.filter(poet =>
+
+            (poet.name + " " + poet.chinese)
+                .toLowerCase()
+                .includes(query)
+
+        );
+
+        results.innerHTML = filtered.length
+
+            ? filtered.map(poetProfile).join("")
+
+            : `<p>No results / 未找到相關詩人</p>`;
+
+    }
+
+    search.addEventListener("input", filterPoets);
+
+    filterPoets();
+
+}
+
+
+// ========================================
+// 11. INDIVIDUAL POET PAGE
+// ========================================
+
+function renderPoet(id) {
+
+    const poet = getPoet(id);
+
+    if (!poet) {
+        renderPoets();
+        return;
+    }
+
+    updateTabs("poets");
+
+    content.innerHTML = `
+
+        <a class="archive-back" href="#poets">
+            ← ALL POETS / 詩人名錄
+        </a>
+
+        ${poetProfile(poet)}
+
+    `;
+
+}
+
+
+// ========================================
+// 12. INDIVIDUAL POEM READING PAGE
+// ========================================
+
+function renderPoem(id) {
+
+    const poem = getPoem(id);
+
+    if (!poem) {
+        renderPoems();
+        return;
+    }
+
+    const poet = getPoet(poem.poet);
+
+    const issue = getIssue(poem.issue);
+
+    const issuePoems = poems.filter(
+        item => item.issue === poem.issue
+    );
+
+    const index = issuePoems.findIndex(
+        item => item.id === poem.id
+    );
+
+    const previous = issuePoems[index - 1];
+
+    const next = issuePoems[index + 1];
+
+    updateTabs("poems");
+
+    content.innerHTML = `
+
+        <a class="archive-back" href="#poems">
+            ← ALL POEMS / 所有詩作
+        </a>
+
+        <article class="poem-reading">
+
+            <div class="eyebrow">
+
+                <a href="#issues">
+                    ${escapeHTML(issue.volume)}
+                    · ${escapeHTML(issue.date)}
+                </a>
+
+            </div>
+
+            <h2 class="reading-title">
+
+                ${escapeHTML(poem.title)}
+
+                <span lang="zh-Hant">
+                    ${escapeHTML(poem.chinese)}
+                </span>
+
+            </h2>
+
+            <div class="reading-author">
+
+                <a href="#poet/${poet.id}">
+
+                    ${escapeHTML(poet.name)}
+                    <span lang="zh-Hant">
+                        ${escapeHTML(poet.chinese)}
+                    </span>
+
+                </a>
+
+            </div>
+
+            <div class="bilingual-poem">
+
+                <section class="poem-column">
+
+                    <div class="eyebrow">
+                        ORIGINAL / 原文
+                    </div>
+
+                    <div class="poem-text"
+                         lang="${poem.originalLanguage}">${escapeHTML(poem.original)}</div>
+
+                </section>
+
+                <section class="poem-column">
+
+                    <div class="eyebrow">
+                        TRANSLATION / 譯文
+                    </div>
+
+                    <div class="poem-text"
+                         lang="${poem.translationLanguage}">${escapeHTML(poem.translation)}</div>
+
+                </section>
+
+            </div>
+
+        </article>
+
+
+        <!-- INLINE LAO TIAN NAI VOTING -->
+
+        <section class="vote-section">
+
+            <h3 class="vote-heading" lang="zh-Hant">
+                老天奶！
+            </h3>
+
+            <p><em>
+                Did this poem make you look twice?
+            </em></p>
+
+            <div class="vote-count" id="vote-count">
+                ${getVoteCount(poem.id)}
+            </div>
+
+            <div class="eyebrow">
+                READERS' VOTES / 讀者投票
+            </div>
+
+            <form class="vote-form" id="vote-form">
+
+                <div class="vote-input-row">
+
+                    <input type="email"
+                           id="vote-email"
+                           class="vote-email"
+                           aria-label="Email address"
+                           placeholder="Email / 電子郵箱"
+                           autocomplete="email"
+                           required>
+
+                    <button type="submit"
+                            class="vote-button">
+                        老天奶！
+                    </button>
+
+                </div>
+
+                <label class="subscribe-label">
+
+                    <input type="checkbox"
+                           id="subscribe">
+
+                    <span>
+
+                        Subscribe to Double Take Press
+
+                        <span lang="zh-Hant">
+                            / 訂閱且慢文字社
+                        </span>
+
+                    </span>
+
+                </label>
+
+                <div id="vote-status"
+                     class="vote-status"
+                     role="status"
+                     aria-live="polite"></div>
+
+                <div class="vote-policy">
+
+                    One email. One vote per poem.
+
+                    <br>
+
+                    <span lang="zh-Hant">
+                        每個郵箱對每首詩僅可投票一次。
+                    </span>
+
+                    <br>
+
+                    Demo only. Please use an example email.
+
+                    <br>
+
+                    <span lang="zh-Hant">
+                        模擬投票，請使用示例郵箱。
+                    </span>
+
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <!-- PREVIOUS AND NEXT -->
+
+        <div class="poem-pagination">
+
+            <div>
+
+                ${previous
+
+                    ? `<a href="#poem/${previous.id}">
+                        ← ${escapeHTML(previous.title)}
+                       </a>`
+
+                    : ""
+                }
+
+            </div>
+
+            <div>
+
+                ${next
+
+                    ? `<a href="#poem/${next.id}">
+                        ${escapeHTML(next.title)} →
+                       </a>`
+
+                    : ""
+                }
+
+            </div>
+
+        </div>
+
+    `;
+
+    setupVoting(poem.id);
+
+}
+
+
+// ========================================
+// 13. VOTING FUNCTION
+// ========================================
+
+function setupVoting(poemId) {
+
+    const form = document.getElementById("vote-form");
+
+    const status = document.getElementById("vote-status");
+
+    const emailInput = document.getElementById("vote-email");
+
+    const voteCount = document.getElementById("vote-count");
+
+    const button = form.querySelector("button");
+
+    form.addEventListener("submit", async event => {
+
+        event.preventDefault();
+
+        if (!form.reportValidity()) {
+            return;
+        }
+
+        button.disabled = true;
+
+        try {
+
+            const email = emailInput.value.trim().toLowerCase();
+
+            const emailHash = await hashEmail(email);
+
+            const votes = getVotes(poemId);
+
+            if (votes.includes(emailHash)) {
+
+                status.textContent =
+                    "You have already voted for this poem. / 您已為此詩投過票。";
+
+                return;
+
+            }
+
+            votes.push(emailHash);
+
+            saveVotes(poemId, votes);
+
+            voteCount.textContent = getVoteCount(poemId);
+
+            status.textContent =
+                "Demo vote recorded! / 老天奶已收到！（示例投票）";
+
+            emailInput.value = "";
+
+        } catch {
+
+            status.textContent =
+                "Demo voting is unavailable. / 暫時無法模擬投票，請使用 HTTPS 網頁重試。";
+
+        } finally {
+
+            button.disabled = false;
+
+        }
+
+    });
+
+}
+
+
+// ========================================
+// 14. PAGE ROUTING
+// ========================================
+
+function route() {
+
+    const hash = window.location.hash.slice(1) || "issues";
+
+    const [page, id] = hash.split("/");
+
+    switch (page) {
+
+        case "poems":
+            renderPoems();
+            break;
+
+        case "poets":
+            renderPoets();
+            break;
+
+        case "poem":
+            renderPoem(id);
+            break;
+
+        case "poet":
+            renderPoet(id);
+            break;
+
+        default:
+            renderIssues();
+
+    }
+
+}
+
+window.addEventListener("hashchange", () => {
+
+    route();
+
+    if (window.location.hash.includes("/")) {
+
+        content.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    }
+
+});
+
+route();
+
+})();
+</script>
+
+</body>
+</html>
